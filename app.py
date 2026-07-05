@@ -7,7 +7,7 @@ st.title("🌍 Monitoraggio Globale Violazioni Diritti Umani")
 
 # --- IL PONTE CON GOOGLE SHEETS ---
 # Sostituisci la stringa qui sotto con l'ID che hai copiato dal tuo link!
-ID_FOGLIO = 1s2R3GQ3aaXgretMycKPkVeiMyrgXDlzyjz6JlvhG3qo
+ID_FOGLIO = "1s2R3GQ3aaXgretMycKPkVeiMyrgXDlzyjz6JlvhG3qo"
 
 # Questa formula magica dice a Pandas di scaricare il foglio come CSV in tempo reale
 url_foglio = f"https://docs.google.com/spreadsheets/d/{ID_FOGLIO}/export?format=csv"
